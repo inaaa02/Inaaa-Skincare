@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk — Inaa Skincare</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Katalog Lengkap</span>
+          <h2 class="section-title">Semua Produk Skincare</h2>
+          <p class="section-subtitle">Cari dan filter produk berdasarkan kategori, merek, maupun rentang harga.</p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="form-group">
+            <label for="filterSearch">Pencarian Produk</label>
+            <input type="text" id="filterSearch" class="form-control" placeholder="Ketik nama produk atau merek...">
+          </div>
+          <div class="form-group">
+            <label for="filterCategory">Kategori</label>
+            <select id="filterCategory" class="form-control">
+              <option value="">Semua Kategori</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="filterBrand">Merek</label>
+            <select id="filterBrand" class="form-control">
+              <option value="">Semua Merek</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="filterPrice">Rentang Harga</label>
+            <select id="filterPrice" class="form-control">
+              <option value="">Semua Harga</option>
+              <option value="under-50">Di bawah Rp 50.000</option>
+              <option value="50-100">Rp 50.000 - Rp 100.000</option>
+              <option value="100-200">Rp 100.000 - Rp 200.000</option>
+              <option value="above-200">Di atas Rp 200.000</option>
+            </select>
+          </div>
+          <button type="button" id="btnResetFilter" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <p id="catalogResultCount" style="font-size:0.9rem; color:var(--text-muted); margin-bottom:20px;"></p>
+        <div class="product-grid" id="catalogProductsGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  
+</body>
+</html>

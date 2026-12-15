@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Pemesanan — Inaa Skincare</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Konfirmasi Pesanan</span>
+          <h2 class="section-title">Checkout &amp; Pemesanan WhatsApp</h2>
+          <p class="section-subtitle">Lengkapi data pengiriman di bawah ini untuk membuat format pesanan otomatis ke WhatsApp Inaa Skincare.</p>
+        </div>
+
+        <div id="checkoutEmptyAlert" class="demo-notice" style="display:none; max-width:700px; margin:0 auto 24px; text-align:center;">
+          Keranjang belanja Anda masih kosong. <a href="products.html" style="text-decoration:underline; font-weight:700;">Pilih produk terlebih dahulu</a>.
+        </div>
+
+        <div class="two-col-layout">
+          <div class="card-box">
+            <h3 style="font-size:1.5rem; margin-bottom:18px;">Data Pemesan &amp; Pengiriman</h3>
+            <form id="checkoutForm" style="display:flex; flex-direction:column; gap:16px;">
+              <div class="form-group">
+                <label for="custName">Nama Pelanggan *</label>
+                <input type="text" id="custName" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+              </div>
+              <div class="form-group">
+                <label for="custWa">Nomor WhatsApp *</label>
+                <input type="tel" id="custWa" class="form-control" placeholder="Contoh: 081234567890" required>
+              </div>
+              <div class="form-group">
+                <label for="custAddress">Alamat Lengkap *</label>
+                <textarea id="custAddress" class="form-control" rows="3" placeholder="Nama jalan, nomor rumah, kelurahan, kecamatan, kota..." required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="custNote">Catatan Pesanan (Opsional)</label>
+                <textarea id="custNote" class="form-control" rows="2" placeholder="Contoh: Tolong bubble wrap ekstra / kirim sore hari"></textarea>
+              </div>
+
+              <div class="demo-notice" style="margin-bottom:0;">
+                <strong>Informasi Pembayaran:</strong> Website ini belum menggunakan payment gateway otomatis. Setelah menekan tombol <strong>Pesan Sekarang</strong>, rincian pesanan akan dikirim ke WhatsApp admin <strong>Inaa Skincare (081256776788)</strong> untuk konfirmasi stok, ongkos kirim, dan metode pembayaran.
+              </div>
+
+              <button type="submit" id="btnSubmitOrder" class="btn btn-whatsapp" style="width:100%; font-size:1rem;">
+                Pesan Sekarang via WhatsApp
+              </button>
+            </form>
+
+            <div id="checkoutStatusBox" class="demo-notice" style="display:none; margin-top:16px; background:#E8F5E9; border-color:#A5D6A7; color:#1B5E20;"></div>
+          </div>
+
+          <div class="card-box">
+            <h3 style="font-size:1.5rem; margin-bottom:14px;">Ringkasan Pesanan</h3>
+            <div id="checkoutItemsList"></div>
+            <div class="summary-row" style="margin-top:16px;">
+              <span>Jumlah Produk</span>
+              <strong id="checkoutTotalQty">0 item</strong>
+            </div>
+            <div class="summary-row">
+              <span>Subtotal Produk</span>
+              <strong id="checkoutSubtotal">Rp 0</strong>
+            </div>
+            <div class="summary-total">
+              <span>Total Pembayaran</span>
+              <span id="checkoutGrandTotal">Rp 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
